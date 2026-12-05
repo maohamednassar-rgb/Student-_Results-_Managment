@@ -1,0 +1,88 @@
+/* إعدادات عامة */
+body {
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #263445;
+    min-height: 100vh;
+}
+
+.navbar {
+    background: linear-gradient(135deg, #173b67, #2563a6);
+    padding: 16px 0;
+}
+
+h1, h4 {
+    color: #173b67;
+}
+
+.card {
+    border: none;
+    border-radius: 14px;
+}
+
+.form-control {
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.form-control:focus {
+    border-color: #2563a6;
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 166, 0.15);
+}
+
+.btn {
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.student-item {
+    background-color: #f1f6fc;
+    border-right: 4px solid #2563a6;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+.student-item h5 {
+    color: #173b67;
+    font-weight: bold;
+}
+
+.report-box {
+    background-color: #eaf7ef;
+    border-right: 5px solid #198754;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.report-box h5 {
+    color: #146c43;
+    font-weight: bold;
+}
+
+.report-student {
+    background-color: #fff;
+    padding: 12px;
+    margin-top: 10px;
+    border-radius: 7px;
+}
+
+footer {
+    background-color: #173b67;
+    color: #fff;
+}
+
+@media (max-width: 576px) {
+    main.container {
+        padding-top: 25px !important;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .card {
+        padding: 18px !important;
+    }
+}
